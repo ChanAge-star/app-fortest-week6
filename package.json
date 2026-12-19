@@ -1,6 +1,7 @@
 {
   "name": "app-fortest-week6",
   "version": "0.1.0",
+  "type": "module",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -9,6 +10,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "dotenv": "18.0.10",
+    "node-fetch": "3.3.2",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
