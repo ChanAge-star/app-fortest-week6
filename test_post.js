@@ -16,8 +16,9 @@ const addUser = async (username) => {
         },
         body:JSON.stringify({ id, username })
     });
-};
 
+};
+addUser("高橋風香")
 
 const updateUser = async (id, newUsername) => {
     const url = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/userTable?id=eq.${id}`;
@@ -33,7 +34,7 @@ const updateUser = async (id, newUsername) => {
     });
 };
 
-
+updateUser(2, "田中花子")
 
 const deleteUser = async (id) => {
     const url = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/userTable?id=eq.${id}`;
@@ -45,7 +46,6 @@ const deleteUser = async (id) => {
             "Authorization": `Bearer ${process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY}`
         }
     });
-
     console.log(`ユーザーID ${id} を削除しました`);
 };
 
